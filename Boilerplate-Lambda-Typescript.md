@@ -2,7 +2,7 @@
 
 This is a boilerplate to help you initiate the AWS Lambda project using Typescript, in this boilerplate, there are `terraform code` to provision the stacks and the initial `Typescript source code` in the sources directory
 
-### Features
+## Features
 
 - Terraform code to provision the AWS Lambda project
 - Typescript source code in the `sources` directory
